@@ -1,0 +1,16 @@
+# What is made along the way
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# A model folder next to the code, or a link to one (the server looks there too)
+model
+
+# What runs leave behind
+validation/
+*.log
+
+# The coding agents' own folders
+.zcode/
+.claude/

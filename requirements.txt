@@ -1,0 +1,30 @@
+# What the web edition needs, in one Python environment: the server
+# (cellgemma_web/) and the engine (engine/engine.py), which the server runs
+# under the interpreter it runs under itself.
+#
+#   python3 -m venv .venv && source .venv/bin/activate
+#   pip install -r requirements.txt
+#
+# Apple Silicon Macs only: the engine runs on MLX. Python 3.11 or newer (one
+# of the server's packages, fastapi, needs it; 3.12 is what this was tested
+# with). The engine's packages are pinned to the versions it is developed and
+# tested against; upgrade them together with the engine, and run its tests
+# (engine/tests) after.
+
+# The engine
+mlx==0.32.5
+mlx-lm==0.31.3
+numpy==2.2.6
+safetensors==0.8.0
+sentencepiece==0.2.3
+tokenizers==0.23.3
+transformers==5.20.2
+huggingface_hub==2.5.0
+# Only engine/prepare.py reads h5ad and 10x HDF5 files with it (data
+# preparation, which the page does not offer yet); prediction does not.
+h5py==3.16.0
+
+# The server
+fastapi==0.167.0
+uvicorn==0.56.0
+httpx==0.29.0

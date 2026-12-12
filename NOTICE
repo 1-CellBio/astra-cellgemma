@@ -1,0 +1,9 @@
+ASTRA CellGemma
+Copyright 2026 JLiu
+
+This software runs CellGemma, a model built by Google DeepMind.
+The model and its weights are not part of this software.
+
+The page under web/ is given as it was built; its source is not published.
+It is built with libraries of their own makers, whose notices are in
+web/THIRD-PARTY-NOTICES.txt.

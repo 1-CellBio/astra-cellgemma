@@ -1,0 +1,265 @@
+{
+ "id": "bf16",
+ "repo": "bsisduck/cellgemma-e4b-mlx-bf16",
+ "revision": "f649f0995b648c9b6c1fb8a8a3c8567ae2dc8374",
+ "title": "CellGemma E4B (MLX BF16)",
+ "bytes": 15601372663,
+ "files": [
+  {
+   "path": "decoders/dong/config.json",
+   "bytes": 68,
+   "sha256": "d424d3f4e6637258a8dc82788c0d508d5cda845ce1c8eb2e77f368205a9714ce"
+  },
+  {
+   "path": "decoders/emeraldbay/config.json",
+   "bytes": 68,
+   "sha256": "d424d3f4e6637258a8dc82788c0d508d5cda845ce1c8eb2e77f368205a9714ce"
+  },
+  {
+   "path": "decoders/hepg2/config.json",
+   "bytes": 68,
+   "sha256": "d424d3f4e6637258a8dc82788c0d508d5cda845ce1c8eb2e77f368205a9714ce"
+  },
+  {
+   "path": "decoders/jurkat/config.json",
+   "bytes": 68,
+   "sha256": "d424d3f4e6637258a8dc82788c0d508d5cda845ce1c8eb2e77f368205a9714ce"
+  },
+  {
+   "path": "decoders/k562/config.json",
+   "bytes": 68,
+   "sha256": "d424d3f4e6637258a8dc82788c0d508d5cda845ce1c8eb2e77f368205a9714ce"
+  },
+  {
+   "path": "decoders/l1000/config.json",
+   "bytes": 68,
+   "sha256": "d424d3f4e6637258a8dc82788c0d508d5cda845ce1c8eb2e77f368205a9714ce"
+  },
+  {
+   "path": "decoders/norman/config.json",
+   "bytes": 68,
+   "sha256": "d424d3f4e6637258a8dc82788c0d508d5cda845ce1c8eb2e77f368205a9714ce"
+  },
+  {
+   "path": "decoders/parse/config.json",
+   "bytes": 68,
+   "sha256": "d424d3f4e6637258a8dc82788c0d508d5cda845ce1c8eb2e77f368205a9714ce"
+  },
+  {
+   "path": "decoders/rpe1/config.json",
+   "bytes": 68,
+   "sha256": "d424d3f4e6637258a8dc82788c0d508d5cda845ce1c8eb2e77f368205a9714ce"
+  },
+  {
+   "path": "decoders/sciplex/config.json",
+   "bytes": 68,
+   "sha256": "d424d3f4e6637258a8dc82788c0d508d5cda845ce1c8eb2e77f368205a9714ce"
+  },
+  {
+   "path": "decoders/tahoe/config.json",
+   "bytes": 68,
+   "sha256": "d424d3f4e6637258a8dc82788c0d508d5cda845ce1c8eb2e77f368205a9714ce"
+  },
+  {
+   "path": "decoders/tisch/config.json",
+   "bytes": 68,
+   "sha256": "d424d3f4e6637258a8dc82788c0d508d5cda845ce1c8eb2e77f368205a9714ce"
+  },
+  {
+   "path": "decoders/vcc/config.json",
+   "bytes": 68,
+   "sha256": "d424d3f4e6637258a8dc82788c0d508d5cda845ce1c8eb2e77f368205a9714ce"
+  },
+  {
+   "path": "generation_config.json",
+   "bytes": 182,
+   "sha256": "d3624decedd1d0d6eb94a14435aec476554266ab65672a5b9eff1c03920ec072"
+  },
+  {
+   "path": "tokenizer_config.json",
+   "bytes": 1468,
+   "sha256": "a4da47b53117014a7fda9a890516407931680a5542d1ad339d283fd3ca9326c5"
+  },
+  {
+   "path": "config.json",
+   "bytes": 3161,
+   "sha256": "82f5aa52988d692fea4711673a3ce27fc434f90c5599b0b33aaa9e8e4be7dc43"
+  },
+  {
+   "path": "LICENSE",
+   "bytes": 11358,
+   "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+   "optional": true
+  },
+  {
+   "path": "decoders/dong/model.safetensors",
+   "bytes": 12100,
+   "sha256": "40ea2ae7fd5a2598386fe935b124a4d0326098c98738c62978d5898bf5de81db"
+  },
+  {
+   "path": "decoders/emeraldbay/model.safetensors",
+   "bytes": 12100,
+   "sha256": "a0b673936327e943931473394024264aff1897c113602ed591d37bd54bd058a3"
+  },
+  {
+   "path": "decoders/hepg2/model.safetensors",
+   "bytes": 12100,
+   "sha256": "7ff107be9436426fe3ccd0c30aa08a8964ae292b5043cb00d63ac17e8426a7ae"
+  },
+  {
+   "path": "decoders/jurkat/model.safetensors",
+   "bytes": 12100,
+   "sha256": "864dcab3d313cba95322fcf98a1f3f08b1e661ffdb894a7770edfc2ec74034ae"
+  },
+  {
+   "path": "decoders/k562/model.safetensors",
+   "bytes": 12100,
+   "sha256": "1e1b1eb065444018a47fad38250bac63d53dce702c07e5893fd8bd10d2791b67"
+  },
+  {
+   "path": "decoders/l1000/model.safetensors",
+   "bytes": 12100,
+   "sha256": "994b4c6140f1e324636dfee0023c3025ae4508652c7a858e4791df81cf0e8043"
+  },
+  {
+   "path": "decoders/norman/model.safetensors",
+   "bytes": 12100,
+   "sha256": "62db24f80bdbce448273bd8d7bde81b95b4b26db0e37c8e40189379bb253146c"
+  },
+  {
+   "path": "decoders/parse/model.safetensors",
+   "bytes": 12100,
+   "sha256": "21a9658494ba5dc48093015bfd5d9c074d3f593dc20f2e4d4559370f8a27b038"
+  },
+  {
+   "path": "decoders/rpe1/model.safetensors",
+   "bytes": 12100,
+   "sha256": "6c04c412989662fe90b385107e3dc8e949a7f21e42d9c7f8be5abb7d51686061"
+  },
+  {
+   "path": "decoders/sciplex/model.safetensors",
+   "bytes": 12100,
+   "sha256": "ee744bc76720881152a96589cf89534bb09563c1ce48a9dc6b66e046dbf50397"
+  },
+  {
+   "path": "decoders/tahoe/model.safetensors",
+   "bytes": 12100,
+   "sha256": "69715e94f9bb6b8f730ead78c64cd1236086784f7f8572ce6aa0fa6e0f6754a0"
+  },
+  {
+   "path": "decoders/tisch/model.safetensors",
+   "bytes": 12100,
+   "sha256": "7a4424015b8121f428ba449e96d7f794dbc72f0499b848c67d25c76df7d4e3ae"
+  },
+  {
+   "path": "decoders/vcc/model.safetensors",
+   "bytes": 12100,
+   "sha256": "932aa16f3afadb9a5498d41fb8b4b87f398cfa9750488df62916e4657bfc4036"
+  },
+  {
+   "path": "model.safetensors.index.json",
+   "bytes": 58653,
+   "sha256": "156f3c8bdbf97573b62875f7bec9b42f0f231a27a78cff3c51077e16a24cb92b"
+  },
+  {
+   "path": "decoders/l1000/mean_delta_global.json",
+   "bytes": 381662,
+   "sha256": "90e681211e491c3c553d322cbb136256e0eb3bd02ffbce284ff0f2b96d02f2e9"
+  },
+  {
+   "path": "decoders/dong/mean_delta_global.json",
+   "bytes": 508433,
+   "sha256": "30efef85101d8ce40726e8e6b182bca07defb4be51e7c1307f810d0b0b65ebf6"
+  },
+  {
+   "path": "decoders/norman/mean_delta_global.json",
+   "bytes": 574197,
+   "sha256": "7b7ac298f9e4e506406a24a46ba4bb38b0e8fde2fa55b2cc8a352a8e8ff8a09b"
+  },
+  {
+   "path": "decoders/hepg2/mean_delta_global.json",
+   "bytes": 583532,
+   "sha256": "79b681429218747d545b09438ca754dde8afe66d70272c8616f82180c2079b9b"
+  },
+  {
+   "path": "decoders/rpe1/mean_delta_global.json",
+   "bytes": 586577,
+   "sha256": "80e68a676f77a998e989ab1b822a4a807de0ef860c3bf2e48cf358470dfd7bc3"
+  },
+  {
+   "path": "decoders/k562/mean_delta_global.json",
+   "bytes": 590062,
+   "sha256": "4ad1790a79ce45ee77a1b6b6d022492433d4837a11a8b2e758e969acbfb3d69c"
+  },
+  {
+   "path": "decoders/jurkat/mean_delta_global.json",
+   "bytes": 590640,
+   "sha256": "d653af49ff015181720074078e2dfbb484a9ccf769ced2b5bdb87b8dfb2a8c58"
+  },
+  {
+   "path": "decoders/vcc/mean_delta_global.json",
+   "bytes": 617673,
+   "sha256": "60a249dce136279f255bbd0893ad2b22b3a5a08ad4ec6503e22d9287443dfa9b"
+  },
+  {
+   "path": "decoders/parse/mean_delta_global.json",
+   "bytes": 623804,
+   "sha256": "343d7435e2d3321038b32306fa58706b748569c6f183a0833bd2db54823f7a5c"
+  },
+  {
+   "path": "decoders/tisch/mean_delta_global.json",
+   "bytes": 633353,
+   "sha256": "e9aac7f0e14c3e412ec9f1533502fabbc4117d2cc91ea3df3eddd7d1f5fadf10"
+  },
+  {
+   "path": "decoders/sciplex/mean_delta_global.json",
+   "bytes": 639582,
+   "sha256": "12c158e588b806a16fa94e0075f5be751feb47ea06b09b149b634706ff3ead3a"
+  },
+  {
+   "path": "decoders/emeraldbay/mean_delta_global.json",
+   "bytes": 679423,
+   "sha256": "2b596b3762d5b664cf5f09ed5160db4291642214f1e65a7a2ef2eee5e3e2f933"
+  },
+  {
+   "path": "decoders/tahoe/mean_delta_global.json",
+   "bytes": 680602,
+   "sha256": "a1aede845f37e3273573fcbc54173c479289d1486172c8796ca3c7063fba8407"
+  },
+  {
+   "path": "kg_sentences.json",
+   "bytes": 30786275,
+   "sha256": "789851c4a58e60f2affce93b10bcafddb6b30000aeba1f62714a02afd1e697d3"
+  },
+  {
+   "path": "tokenizer.json",
+   "bytes": 36338171,
+   "sha256": "70a0687845650b46ebf14dfab645e654f43d404f739b4896ccd97c57b6920096"
+  },
+  {
+   "path": "model-00004-of-00004.safetensors",
+   "bytes": 55050998,
+   "sha256": "8606f1c240fff619ef3704acd662954f2c8d1f2d8a550b8128893fa8e71c23c6"
+  },
+  {
+   "path": "controls_sample.json",
+   "bytes": 65185883,
+   "sha256": "3b8508d709bff931693c7b917a8bee043f42a37cd3e4fe1d0d99ded6516dd935"
+  },
+  {
+   "path": "model-00002-of-00004.safetensors",
+   "bytes": 4011422861,
+   "sha256": "cc0e968b3c4ec0a19472f774967d64c38064ed40c9ea3ab4ac949fc0265217bf"
+  },
+  {
+   "path": "model-00001-of-00004.safetensors",
+   "bytes": 5325376820,
+   "sha256": "6ba2bac381fb9091c32cb40e398b08d99c4aae95f0a22f63d20552a4e59de74f"
+  },
+  {
+   "path": "model-00003-of-00004.safetensors",
+   "bytes": 6069289109,
+   "sha256": "f58f1c952a7bf940b384d846d3d044f331e5ec31bff524a7b642cf82eac578de"
+  }
+ ]
+}
